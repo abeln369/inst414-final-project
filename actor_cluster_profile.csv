@@ -1,0 +1,7 @@
+cluster,name,actors,films_led,well_rated_share
+0,Drama-thriller generalists,617,4943,0.1523366376694315
+1,Comedy,241,1037,0.0935390549662488
+2,Comedy-drama & romance,450,1877,0.13372402770378264
+3,Dramatic actors,383,1247,0.17963111467522053
+4,Action & crime,279,1075,0.16465116279069766
+5,Horror specialists,150,612,0.013071895424836602
